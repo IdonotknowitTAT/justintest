@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MAGI 读数条：顶部 2dp 橙色数据条 + 底部细线，不加整圈边框，
+     看起来是仪表读数而不是可点击按钮（这三个单元本身不响应点击）。 -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#D9050508" />
+        </shape>
+    </item>
+    <item android:height="2dp" android:gravity="top">
+        <shape android:shape="rectangle">
+            <solid android:color="#CCFF6A00" />
+        </shape>
+    </item>
+    <item android:height="1dp" android:gravity="bottom">
+        <shape android:shape="rectangle">
+            <solid android:color="#33FF6A00" />
+        </shape>
+    </item>
+</layer-list>

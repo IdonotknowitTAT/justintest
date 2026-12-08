@@ -1,3 +1,55 @@
 <resources>
-    <string name="app_name">塔罗牌占卜（测试版）</string>
+    <string name="app_name">塔罗牌占卜</string>
+
+    <!-- 四糸乃 -->
+    <string name="brand_yoshino">YOSHINO · ORACLE</string>
+    <string name="title_yoshino">四糸乃占卜</string>
+    <string name="subtitle_yoshino">今天的雨，也在替你说出答案</string>
+    <string name="hint_yoshino">把想问的事写下来…</string>
+    <string name="result_label_yoshino">占卜结果</string>
+    <string name="save_yoshino">保存</string>
+    <string name="deck_yoshino">牌阵</string>
+    <string name="empty_yoshino">把想问的事交给这场雨吧。</string>
+
+    <!-- NERV -->
+    <string name="brand_nerv">NERV // MAGI SYSTEM</string>
+    <string name="title_nerv">三贤者个人终端</string>
+    <string name="subtitle_nerv">MELCHIOR · BALTHASAR · CASPER 全系统联机</string>
+    <string name="hint_nerv">输入提问 // PROMPT</string>
+    <string name="result_label_nerv">MAGI OUTPUT</string>
+    <string name="save_nerv">保存</string>
+    <string name="deck_nerv">牌阵 // DECK</string>
+    <string name="empty_nerv">SYSTEM STANDBY // 等待指令</string>
+
+    <!-- 星枢 -->
+    <string name="brand_astral">ASTRAL · 星枢</string>
+    <string name="title_astral">星枢占卜</string>
+    <string name="subtitle_astral">以星图为凭，以卦为引</string>
+    <string name="hint_astral">写下你想问的事</string>
+    <string name="result_label_astral">解卦</string>
+    <string name="save_astral">保存</string>
+    <string name="deck_astral">牌阵</string>
+    <string name="empty_astral">星图静候你的第一问。</string>
+
+    <!-- 通用 -->
+    <string name="action_today">今日运势</string>
+    <string name="action_draw">占卜</string>
+    <string name="action_liuyao">六爻</string>
+    <string name="action_settings">设置</string>
+
+    <!-- 设置页 -->
+    <string name="settings_title">设置</string>
+    <string name="settings_theme">外观皮肤</string>
+    <string name="settings_theme_hint">切换后立即生效，占卜记录与 API Key 不受影响</string>
+    <string name="skin_yoshino">四糸乃</string>
+    <string name="skin_nerv">NERV</string>
+    <string name="skin_astral">星枢</string>
+    <string name="settings_back">返回</string>
+    <string name="settings_apikey">deepseekapi</string>
+    <string name="settings_apikey_hint">请输入 api</string>
+    <string name="settings_save">保存</string>
+    <string name="settings_show_reasoning">是否展示思考过程</string>
+    <string name="settings_liuyao_ai">是否使用 AI 解读卦象</string>
+    <string name="settings_saved">已保存</string>
+    <string name="settings_skin_applied">已切换外观</string>
 </resources>

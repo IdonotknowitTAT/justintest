@@ -1,67 +1,158 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
+<!--
+  设置页：皮肤切换 + API Key + 两个开关。
+  皮肤切换只写 SharedPreferences 的 ui_skin 键，其余键名与逻辑保持原样。
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#FFFFFF"
+    android:background="?attr/skinRootTint"
     tools:context=".SettingsActivity">
 
-    <Button
-        android:id="@+id/button5"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="返回"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="@null"
+        android:importantForAccessibility="no"
+        android:scaleType="centerCrop"
+        android:src="?attr/skinBackdrop" />
 
-    <TextView
-        android:id="@+id/textView2"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="4dp"
-        android:text="deepseekapi"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/button5" />
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="?attr/skinScrim" />
 
-    <EditText
-        android:id="@+id/editdeepseekapi"
-        android:layout_width="0dp"
-        android:layout_height="34dp"
-        android:layout_marginEnd="8dp"
-        android:hint="请输入api"
-        android:textSize="10dp"
-        android:inputType="textPersonName"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toEndOf="@+id/textView2"
-        app:layout_constraintTop_toTopOf="@+id/textView2" />
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:scrollbars="none">
 
-    <Button
-        android:id="@+id/buttonkeepall"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:text="保存"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/textView2" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingTop="16dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="28dp">
 
-    <Switch
-        android:id="@+id/switch_showreasoning"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="16dp"
-        android:text="是否展示思考过程"
-        app:layout_constraintBottom_toBottomOf="@+id/buttonkeepall"
-        app:layout_constraintStart_toEndOf="@+id/buttonkeepall"
-        app:layout_constraintTop_toTopOf="@+id/buttonkeepall" />
+            <Button
+                android:id="@+id/button5"
+                style="?attr/skinGhostButton"
+                android:layout_width="wrap_content"
+                android:layout_height="38dp"
+                android:text="@string/settings_back" />
 
-    <Switch
-        android:id="@+id/switch_liuyaousedeepseekapi"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="是否使用ai解读挂像"
-        app:layout_constraintStart_toStartOf="@+id/switch_showreasoning"
-        app:layout_constraintTop_toBottomOf="@+id/switch_showreasoning" />
+            <TextView
+                style="?attr/skinTitleStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="@string/settings_title" />
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+            <TextView
+                style="?attr/skinLabelStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="28dp"
+                android:text="@string/settings_theme" />
+
+            <TextView
+                style="?attr/skinSubtitleStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="@string/settings_theme_hint" />
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/chipGroupSkin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:saveEnabled="false"
+                app:chipSpacingHorizontal="8dp"
+                app:selectionRequired="true"
+                app:singleLine="true"
+                app:singleSelection="true">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipYoshino"
+                    style="?attr/skinChipStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/skin_yoshino" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipNerv"
+                    style="?attr/skinChipStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/skin_nerv" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipAstral"
+                    style="?attr/skinChipStyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/skin_astral" />
+            </com.google.android.material.chip.ChipGroup>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="24dp"
+                android:background="?attr/skinDivider" />
+
+            <TextView
+                android:id="@+id/textView2"
+                style="?attr/skinLabelStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:text="@string/settings_apikey" />
+
+            <EditText
+                android:id="@+id/editdeepseekapi"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:layout_marginTop="10dp"
+                android:background="?attr/skinFieldBg"
+                android:hint="@string/settings_apikey_hint"
+                android:inputType="textPassword"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:textColor="?attr/skinText"
+                android:textColorHint="?attr/skinTextDim"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/buttonkeepall"
+                style="?attr/skinPrimaryButton"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:layout_marginTop="16dp"
+                android:text="@string/settings_save" />
+
+            <Switch
+                android:id="@+id/switch_showreasoning"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:text="@string/settings_show_reasoning"
+                android:textColor="?attr/skinText"
+                android:textSize="14sp" />
+
+            <Switch
+                android:id="@+id/switch_liuyaousedeepseekapi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/settings_liuyao_ai"
+                android:textColor="?attr/skinText"
+                android:textSize="14sp" />
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  皮肤引擎：一套布局，三个主题。
+  所有皮肤差异都通过这里的自定义属性下发，布局里只写 ?attr/skinXxx，
+  因此切换皮肤不需要第二份 layout，也不会碰到任何业务代码。
+-->
+<resources>
+    <!-- 背景与容器 -->
+    <attr name="skinRootTint" format="color" />
+    <attr name="skinBackdrop" format="reference" />
+    <attr name="skinScrim" format="reference" />
+    <attr name="skinCardBg" format="reference" />
+    <attr name="skinFieldBg" format="reference" />
+    <attr name="skinSpinnerBg" format="reference" />
+    <attr name="skinHeroFrame" format="reference" />
+    <attr name="skinHeroArt" format="reference" />
+    <attr name="skinAccentRule" format="reference" />
+    <attr name="skinDivider" format="color" />
+
+    <!-- 颜色 -->
+    <attr name="skinText" format="color" />
+    <attr name="skinTextDim" format="color" />
+    <attr name="skinAccent" format="color" />
+    <attr name="skinAccentSoft" format="color" />
+
+    <!-- 样式 -->
+    <attr name="skinPrimaryButton" format="reference" />
+    <attr name="skinGhostButton" format="reference" />
+    <attr name="skinBrandStyle" format="reference" />
+    <attr name="skinTitleStyle" format="reference" />
+    <attr name="skinSubtitleStyle" format="reference" />
+    <attr name="skinLabelStyle" format="reference" />
+    <attr name="skinBodyStyle" format="reference" />
+    <attr name="skinResultStyle" format="reference" />
+    <attr name="skinChipStyle" format="reference" />
+
+    <!-- 文案 -->
+    <attr name="skinBrandText" format="string" />
+    <attr name="skinTitleText" format="string" />
+    <attr name="skinSubtitleText" format="string" />
+    <attr name="skinInputHint" format="string" />
+    <attr name="skinResultLabel" format="string" />
+    <attr name="skinSaveLabel" format="string" />
+    <attr name="skinDeckLabel" format="string" />
+    <attr name="skinResultEmpty" format="string" />
+</resources>

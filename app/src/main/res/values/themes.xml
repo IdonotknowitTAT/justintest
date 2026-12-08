@@ -1,9 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme._333" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+
+    <!-- 启动窗口：所有皮肤共用的一块深空底色 + 烫金标记，
+         避免冷启动时先闪一下默认紫色再切皮肤。 -->
+    <style name="Theme._333" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash_bg</item>
+        <item name="android:statusBarColor">@color/a_root</item>
+        <item name="android:navigationBarColor">@color/a_root</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:forceDarkAllowed">false</item>
     </style>
 
-    <style name="Theme._333" parent="Base.Theme._333" />
+    <!-- ==================== 1. 四糸乃 ==================== -->
+    <style name="SkinThemeYoshino" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/y_accent</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">#DCEEF9</item>
+        <item name="colorOnPrimaryContainer">#14405E</item>
+        <item name="colorSecondary">@color/y_accent_pink</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">#FFE3EC</item>
+        <item name="colorOnSecondaryContainer">#5E2440</item>
+
+        <item name="colorSurface">#F7FBFE</item>
+        <item name="colorOnSurface">@color/y_text</item>
+        <item name="colorSurfaceVariant">#EFF7FC</item>
+        <item name="colorOnSurfaceVariant">@color/y_text_dim</item>
+        <item name="colorSurfaceContainer">#F1F8FD</item>
+        <item name="colorSurfaceContainerLow">#F7FBFE</item>
+        <item name="colorSurfaceContainerHigh">#E9F3FA</item>
+        <item name="colorSurfaceContainerHighest">#E1EEF8</item>
+        <item name="colorSurfaceInverse">@color/y_text</item>
+        <item name="colorOnSurfaceInverse">#F7FBFE</item>
+
+        <item name="colorOutline">#B9D8EA</item>
+        <item name="colorOutlineVariant">#D9E9F4</item>
+        <item name="colorError">#C0392B</item>
+        <item name="colorOnError">@color/white</item>
+
+        <item name="android:colorBackground">@color/y_root</item>
+        <item name="android:textColorPrimary">@color/y_text</item>
+        <item name="android:textColorSecondary">@color/y_text_dim</item>
+        <item name="android:textColorHint">#8FB3CC</item>
+        <item name="android:colorAccent">@color/y_accent</item>
+        <item name="colorControlActivated">@color/y_accent</item>
+        <item name="colorControlNormal">@color/y_text_dim</item>
+        <item name="colorSwitchThumbNormal">@color/white</item>
+
+        <!-- 皮肤 -->
+        <item name="skinRootTint">@color/y_root</item>
+        <item name="skinBackdrop">@drawable/yoshino_bg</item>
+        <item name="skinScrim">@drawable/scrim_yoshino</item>
+        <item name="skinCardBg">@drawable/card_yoshino</item>
+        <item name="skinFieldBg">@drawable/field_yoshino</item>
+        <item name="skinSpinnerBg">@drawable/spinner_yoshino</item>
+        <item name="skinHeroFrame">@drawable/frame_hero_yoshino</item>
+        <item name="skinHeroArt">@drawable/yoshino_hero</item>
+        <item name="skinAccentRule">@drawable/rule_yoshino</item>
+        <item name="skinDivider">@color/y_divider</item>
+        <item name="skinText">@color/y_text</item>
+        <item name="skinTextDim">@color/y_text_dim</item>
+        <item name="skinAccent">@color/y_accent</item>
+        <item name="skinAccentSoft">@color/y_accent_pink</item>
+        <item name="skinPrimaryButton">@style/SkinButton.Primary.Yoshino</item>
+        <item name="skinGhostButton">@style/SkinButton.Ghost.Yoshino</item>
+        <item name="skinBrandStyle">@style/Text.Brand.Yoshino</item>
+        <item name="skinTitleStyle">@style/Text.Title.Yoshino</item>
+        <item name="skinSubtitleStyle">@style/Text.Subtitle.Yoshino</item>
+        <item name="skinLabelStyle">@style/Text.Label.Yoshino</item>
+        <item name="skinBodyStyle">@style/Text.Body.Yoshino</item>
+        <item name="skinResultStyle">@style/Text.Result.Yoshino</item>
+        <item name="skinChipStyle">@style/SkinChip.Yoshino</item>
+        <item name="skinBrandText">@string/brand_yoshino</item>
+        <item name="skinTitleText">@string/title_yoshino</item>
+        <item name="skinSubtitleText">@string/subtitle_yoshino</item>
+        <item name="skinInputHint">@string/hint_yoshino</item>
+        <item name="skinResultLabel">@string/result_label_yoshino</item>
+        <item name="skinSaveLabel">@string/save_yoshino</item>
+        <item name="skinDeckLabel">@string/deck_yoshino</item>
+        <item name="skinResultEmpty">@string/empty_yoshino</item>
+        <item name="materialButtonStyle">@style/SkinButton.Primary.Yoshino</item>
+
+        <item name="android:windowBackground">@color/y_root</item>
+        <item name="android:statusBarColor">@color/y_status</item>
+        <item name="android:navigationBarColor">@color/y_nav</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+
+    <!-- ==================== 2. NERV ==================== -->
+    <style name="SkinThemeNerv" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/n_accent</item>
+        <item name="colorOnPrimary">@color/n_btn_primary_text</item>
+        <item name="colorPrimaryContainer">#3A1B03</item>
+        <item name="colorOnPrimaryContainer">#FFC79B</item>
+        <item name="colorSecondary">#7A5AA8</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">#241833</item>
+        <item name="colorOnSecondaryContainer">#D9C3F5</item>
+
+        <item name="colorSurface">#0B0B10</item>
+        <item name="colorOnSurface">@color/n_text</item>
+        <item name="colorSurfaceVariant">#14141B</item>
+        <item name="colorOnSurfaceVariant">@color/n_text_dim</item>
+        <item name="colorSurfaceContainer">#0E0E14</item>
+        <item name="colorSurfaceContainerLow">#0A0A0F</item>
+        <item name="colorSurfaceContainerHigh">#16161E</item>
+        <item name="colorSurfaceContainerHighest">#1C1C26</item>
+        <item name="colorSurfaceInverse">@color/n_text</item>
+        <item name="colorOnSurfaceInverse">#0B0B10</item>
+
+        <item name="colorOutline">#4A4A55</item>
+        <item name="colorOutlineVariant">#26262F</item>
+        <item name="colorError">#FF4D4D</item>
+        <item name="colorOnError">#0A0A0C</item>
+
+        <item name="android:colorBackground">@color/n_root</item>
+        <item name="android:textColorPrimary">@color/n_text</item>
+        <item name="android:textColorSecondary">@color/n_text_dim</item>
+        <item name="android:textColorHint">#6C6C76</item>
+        <item name="android:colorAccent">@color/n_accent</item>
+        <item name="colorControlActivated">@color/n_accent</item>
+        <item name="colorControlNormal">@color/n_text_dim</item>
+        <item name="colorSwitchThumbNormal">#D0D0D6</item>
+
+        <item name="skinRootTint">@color/n_root</item>
+        <item name="skinBackdrop">@drawable/nerv_bg</item>
+        <item name="skinScrim">@drawable/scrim_nerv</item>
+        <item name="skinCardBg">@drawable/card_nerv</item>
+        <item name="skinFieldBg">@drawable/field_nerv</item>
+        <item name="skinSpinnerBg">@drawable/spinner_nerv</item>
+        <item name="skinHeroFrame">@drawable/frame_hero_nerv</item>
+        <item name="skinHeroArt">@drawable/nerv_emblem</item>
+        <item name="skinAccentRule">@drawable/rule_nerv</item>
+        <item name="skinDivider">@color/n_divider</item>
+        <item name="skinText">@color/n_text</item>
+        <item name="skinTextDim">@color/n_text_dim</item>
+        <item name="skinAccent">@color/n_accent</item>
+        <item name="skinAccentSoft">@color/n_green</item>
+        <item name="skinPrimaryButton">@style/SkinButton.Primary.Nerv</item>
+        <item name="skinGhostButton">@style/SkinButton.Ghost.Nerv</item>
+        <item name="skinBrandStyle">@style/Text.Brand.Nerv</item>
+        <item name="skinTitleStyle">@style/Text.Title.Nerv</item>
+        <item name="skinSubtitleStyle">@style/Text.Subtitle.Nerv</item>
+        <item name="skinLabelStyle">@style/Text.Label.Nerv</item>
+        <item name="skinBodyStyle">@style/Text.Body.Nerv</item>
+        <item name="skinResultStyle">@style/Text.Result.Nerv</item>
+        <item name="skinChipStyle">@style/SkinChip.Nerv</item>
+        <item name="skinBrandText">@string/brand_nerv</item>
+        <item name="skinTitleText">@string/title_nerv</item>
+        <item name="skinSubtitleText">@string/subtitle_nerv</item>
+        <item name="skinInputHint">@string/hint_nerv</item>
+        <item name="skinResultLabel">@string/result_label_nerv</item>
+        <item name="skinSaveLabel">@string/save_nerv</item>
+        <item name="skinDeckLabel">@string/deck_nerv</item>
+        <item name="skinResultEmpty">@string/empty_nerv</item>
+        <item name="materialButtonStyle">@style/SkinButton.Primary.Nerv</item>
+
+        <item name="android:windowBackground">@color/n_root</item>
+        <item name="android:statusBarColor">@color/n_status</item>
+        <item name="android:navigationBarColor">@color/n_nav</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+
+    <!-- ==================== 3. 星枢（自定义） ==================== -->
+    <style name="SkinThemeAstral" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/a_gold</item>
+        <item name="colorOnPrimary">@color/a_btn_primary_text</item>
+        <item name="colorPrimaryContainer">#2A2214</item>
+        <item name="colorOnPrimaryContainer">@color/a_gold_hi</item>
+        <item name="colorSecondary">#6E5C9E</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">#221B36</item>
+        <item name="colorOnSecondaryContainer">#CFC2EC</item>
+
+        <item name="colorSurface">#0A1120</item>
+        <item name="colorOnSurface">@color/a_text</item>
+        <item name="colorSurfaceVariant">#0E1626</item>
+        <item name="colorOnSurfaceVariant">@color/a_text_dim</item>
+        <item name="colorSurfaceContainer">#0B1222</item>
+        <item name="colorSurfaceContainerLow">#080E1A</item>
+        <item name="colorSurfaceContainerHigh">#101A2C</item>
+        <item name="colorSurfaceContainerHighest">#142034</item>
+        <item name="colorSurfaceInverse">@color/a_text</item>
+        <item name="colorOnSurfaceInverse">#0A1120</item>
+
+        <item name="colorOutline">#4A4436</item>
+        <item name="colorOutlineVariant">#2A2A22</item>
+        <item name="colorError">#D9534F</item>
+        <item name="colorOnError">#120C0A</item>
+
+        <item name="android:colorBackground">@color/a_root</item>
+        <item name="android:textColorPrimary">@color/a_text</item>
+        <item name="android:textColorSecondary">@color/a_text_dim</item>
+        <item name="android:textColorHint">#6E6250</item>
+        <item name="android:colorAccent">@color/a_gold</item>
+        <item name="colorControlActivated">@color/a_gold</item>
+        <item name="colorControlNormal">@color/a_text_dim</item>
+        <item name="colorSwitchThumbNormal">#D8D0BC</item>
+
+        <item name="skinRootTint">@color/a_root</item>
+        <item name="skinBackdrop">@drawable/astral_bg</item>
+        <item name="skinScrim">@drawable/scrim_astral</item>
+        <item name="skinCardBg">@drawable/card_astral</item>
+        <item name="skinFieldBg">@drawable/field_astral</item>
+        <item name="skinSpinnerBg">@drawable/spinner_astral</item>
+        <item name="skinHeroFrame">@drawable/frame_hero_astral</item>
+        <item name="skinHeroArt">@drawable/astral_hero</item>
+        <item name="skinAccentRule">@drawable/rule_astral</item>
+        <item name="skinDivider">@color/a_divider</item>
+        <item name="skinText">@color/a_text</item>
+        <item name="skinTextDim">@color/a_text_dim</item>
+        <item name="skinAccent">@color/a_gold</item>
+        <item name="skinAccentSoft">@color/a_gold_hi</item>
+        <item name="skinPrimaryButton">@style/SkinButton.Primary.Astral</item>
+        <item name="skinGhostButton">@style/SkinButton.Ghost.Astral</item>
+        <item name="skinBrandStyle">@style/Text.Brand.Astral</item>
+        <item name="skinTitleStyle">@style/Text.Title.Astral</item>
+        <item name="skinSubtitleStyle">@style/Text.Subtitle.Astral</item>
+        <item name="skinLabelStyle">@style/Text.Label.Astral</item>
+        <item name="skinBodyStyle">@style/Text.Body.Astral</item>
+        <item name="skinResultStyle">@style/Text.Result.Astral</item>
+        <item name="skinChipStyle">@style/SkinChip.Astral</item>
+        <item name="skinBrandText">@string/brand_astral</item>
+        <item name="skinTitleText">@string/title_astral</item>
+        <item name="skinSubtitleText">@string/subtitle_astral</item>
+        <item name="skinInputHint">@string/hint_astral</item>
+        <item name="skinResultLabel">@string/result_label_astral</item>
+        <item name="skinSaveLabel">@string/save_astral</item>
+        <item name="skinDeckLabel">@string/deck_astral</item>
+        <item name="skinResultEmpty">@string/empty_astral</item>
+        <item name="materialButtonStyle">@style/SkinButton.Primary.Astral</item>
+
+        <item name="android:windowBackground">@color/a_root</item>
+        <item name="android:statusBarColor">@color/a_status</item>
+        <item name="android:navigationBarColor">@color/a_nav</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
 </resources>

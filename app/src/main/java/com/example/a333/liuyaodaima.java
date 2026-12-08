@@ -10,7 +10,7 @@ public class liuyaodaima {
         }
         return count+6; // 返回值直接是 0,1,2,3
     }
-    public String suangua(int a){//用于翻译挂像的，目前未填写
+    public String suangua(int a){//用于翻译卦象的，目前未填写
        String string= switch (a){
             case 0->"老阴";
             case 1 ->"少阳";

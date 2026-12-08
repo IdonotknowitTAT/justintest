@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/a_field" />
+            <corners android:radius="8dp" />
+            <stroke android:width="1dp" android:color="#4DD9B871" />
+        </shape>
+    </item>
+    <item
+        android:width="16dp"
+        android:height="16dp"
+        android:drawable="@drawable/chevron_gold"
+        android:gravity="end|center_vertical"
+        android:right="10dp" />
+</layer-list>
